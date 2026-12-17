@@ -1,13 +1,23 @@
 codexPlus.extension((ctx) => {
   const styleId = "codex-plus-ext-hide-codexpp-sidebar";
   const selectors = {
-    main: ["#codex-plus-sidebar-nav", "#codex-plus-rail-nav"],
-    extensions: ["#codex-plus-rail-extensions"],
-    recommendations: ["#codex-plus-rail-sponsor"],
-    provider: ["#codex-plus-rail-provider"],
-    remote: ["#codex-plus-rail-remote"],
-    weixin: ["#codex-plus-rail-weixin"],
-    tasks: ["#codex-plus-rail-tasks"],
+    main: [
+      '#codex-plus-sidebar-nav > button[aria-label="Codex++"]',
+      '[data-codex-plus-sidebar-entry="codex-plus-rail-nav"]',
+      "#codex-plus-rail-nav",
+    ],
+    extensions: [
+      "#codex-plus-rail-extensions",
+      '[data-codex-plus-sidebar-entry="codex-plus-rail-extensions"]',
+    ],
+    recommendations: [
+      "#codex-plus-rail-sponsor",
+      '[data-codex-plus-sidebar-entry="codex-plus-rail-sponsor"]',
+    ],
+    tasks: [
+      "#codex-plus-rail-tasks",
+      '[data-codex-plus-sidebar-entry="codex-plus-rail-tasks"]',
+    ],
   };
 
   let style;
